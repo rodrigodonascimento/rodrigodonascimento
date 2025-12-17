@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Rodrigo 👋
 
-<!--
-**rodrigodonascimento/rodrigodonascimento** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hobies
+- Asssitir filmes e séries com a família;
+- Passear com filha;
+- Cozinhar.
 
-Here are some ideas to get you started:
+### Formação
+- Cursando Análise e Desenvolvimento de Sistemas;
+- Growdev
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Experiência Profissional
+- Suporte
+- Técnico em informática
+
+### Linguagens
+[![Ícone PHP](https://img.icons8.com/?size=50&id=UGYn5TapNioV&format=png&color=000000)](https://www.php.net/)
+[![Ícone Javascript](https://img.icons8.com/?size=50&id=V6HShIzw21x7&format=png&color=000000)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+[![Ícone Java](https://img.icons8.com/?size=50&id=FRRACRKRsw2s&format=png&color=000000)](https://www.java.com/pt-BR/)
+
+### Estou estudando
+- Java
+- Vtex Io
+- TypeScript
+
+### Contatos
+[![Ícone LinkedIn](https://img.icons8.com/?size=50&id=13930&format=png&color=000000)](https://www.linkedin.com/in/rodrigo-do-nascimento-desenvolvedor-web/)
